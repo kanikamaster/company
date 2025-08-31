@@ -1,0 +1,455 @@
+/* 共通 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ヘッダー */
+header {
+  display: flex;
+  height: 80px;
+  background-color: #eee;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000; 
+}
+
+.logo {
+  margin-left: 24px;
+  margin-top: 8px;
+  width: 50px;
+  height: auto; 
+}
+
+h1 {
+  margin-right: 180px;
+}
+
+span {
+  color: #3D90D7;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  font-weight: bold;
+}
+
+.list-1 {
+  width: 500px;
+  justify-content: space-between;
+  margin-right: 100px;
+}
+
+.list-1 li {
+  border-bottom: 4px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.list-2 {
+  width: 240px;
+  justify-content: space-between;
+}
+
+.recruit-btn {
+  background-color: #B5FCCD;
+  border: none;
+  padding: 12px 16px;
+  font-weight: bold;
+}
+
+main {
+  padding-top: 120px;
+}
+
+/* ヒーローの画像 */
+.swiper {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: 24px;
+}
+
+/* 新着情報 */
+.info {
+  margin-top: 160px;
+  max-width: 100%;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 60px;
+}
+
+small {
+  display: block;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.info-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.info-content {
+  display: flex;
+  border-bottom: 1px solid #000;
+  margin-top: 8px;
+}
+
+.info-content p {
+  margin-right: 80px;
+}
+
+.color {
+  background-color: #B5FCCD;
+}
+
+.info-btn {
+  text-align: center;
+}
+
+.info-btn button {
+  background-color: #B5FCCD;
+  color: #222;
+  font-weight: bold;
+  padding: 10px 45px;
+  margin-top: 36px;
+  border: none;
+}
+
+/* 会社概要＋提携サービス */
+.company-wrapper {
+  max-width: 100%;
+  /* 背景画像 */
+  background-image: url('img/program.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 8px 0 40px;
+  margin-top: 40px;
+}
+
+.caption {
+  color: #fff;
+}
+
+.square-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.square {
+  padding: 60px 80px;
+  background-color: #7AC6D2;
+  text-align: center;
+}
+
+.square-img01 {
+  width: 45px;
+  height: 45px;
+  margin: 0 auto;
+  background-image: url(img/company00.png);
+}
+
+.square-img02 {
+  width: 45px;
+  height: 45px;
+  margin: 0 auto;
+  background-image: url(img/gear00.png);
+}
+
+.square-img03 {
+  width: 45px;
+  height: 45px;
+  margin: 0 auto;
+  background-image: url(img/human00.png);
+}
+
+.square-img04 {
+  width: 45px;
+  height: 45px;
+  margin: 0 auto;
+  background-image: url(img/work00.png);
+}
+
+.square h3 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.square p {
+  margin: 16px 0;
+}
+
+.arrow {
+  width: 30px;
+  height: 30px;
+  margin: 0 auto;
+  background-image: url(img/arrow00.png);
+}
+
+/* お問い合わせ */
+.contact-wrapper {
+  display: flex;
+  height: 400px;
+  text-align: center;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 100%;
+}
+
+.contact-left, .contact-right {
+  width: 50%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-left {
+  color: #fff;
+  background-image: url('img/number.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.contact-right {
+  background-color: #eee;
+}
+
+h4 {
+  font-size: 24px;
+}
+
+.contact-right button {
+  width: 400px;
+  height: 100px;
+  font-size: 24px;
+  font-weight: bold;
+  border: none;
+  background-color: #B5FCCD;
+}
+
+/* フッター */
+.footer-wrapper {
+  padding-top: 64px;
+  display: flex;
+  background-color: #eee;
+}
+
+.footer-wrapper h1 {
+  font-size: 40px;
+}
+
+.footer-title {
+  width: 600px;
+  height: 300px;
+  margin: 0 80px;
+}
+
+.footer-title span {
+  margin-left: 40px;
+  color: #000;
+}
+
+.footer-title h5 {
+  font-size: 18px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  width: 200px;
+  height: 180px;
+  margin-right: 40px;
+  margin-top: 56px;
+  border-left: 8px solid #B5FCCD;
+}
+
+.footer-content h6 {
+  width: 200px;
+  font-size: 22px;
+  margin-bottom: 36px;
+  margin-left: 12px;
+}
+
+.footer-content p {
+  width: 200px;
+  margin-bottom: 16px;
+  margin-left: 12px;
+  padding: 2px;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+/* hover */
+.list-1 li:hover {
+   border-bottom-color: #3D90D7;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: #3D90D7;
+  color: #fff;
+}
+
+.square:hover {
+  background-color: #3D90D7;
+  color: #fff;
+}
+
+.square:hover .square-img01 {
+  background-image: url(img/company01.png);
+}
+
+.square:hover .square-img02 {
+  background-image: url(img/gear01.png);
+}
+
+.square:hover .square-img03 {
+  background-image: url(img/human01.png);
+}
+
+.square:hover .square-img04 {
+  background-image: url(img/work01.png);
+}
+
+.square:hover .arrow {
+  background-image: url(img/arrow01.png);
+}
+
+.footer-content p:hover {
+  background-color: #B5FCCD;
+  color: #999;
+}
+
+/* メディアクエリ(共通) */
+@media (max-width: 1300px) {
+  header h1 {
+    width: 160px;
+  }
+}
+
+@media (max-width: 1195px) {
+  header h1 {
+    font-size: 20px;
+  }
+  .list-1 {
+    font-size: 12px;
+  }
+  .list-2 {
+    display: none;
+  }
+  .footer-content{
+    display: none;
+  }
+}
+
+/* タブレット用 */  
+@media (max-width: 1500px) {
+  .logo {
+    margin-left: 40px;
+    width: 60px;
+  }
+  header h1 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo {
+    width: 50px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  .list-1, .list-2 {
+    display: none;
+  }
+  .swiper-slide img {
+    height: 350px;
+  }
+  .swiper {
+    max-width: 500px;
+  }
+  .swiper-pagination{
+    display: none;
+  }
+
+  /* 新着情報 */
+  .info-wrapper {
+    max-width: 600px;
+  }
+  .info-content p {
+    font-size: 12px;
+  }
+
+  /* 会社概要＋提携サービス */
+  .square-wrapper {
+    flex-direction: column
+  }
+  .square {
+    padding: 10px;
+    margin-top: 36px;
+  }
+
+  /* お問い合わせ */
+  h4 {
+    font-size: 16px;
+  }
+  .contact-right button {
+    width: 100px;
+    font-size: 16px;
+  }
+  /* フッター */
+  .footer-title {
+    width: 600px;
+    margin-left: 60px;
+  }
+  .footer-title h1 {
+    font-size: 32px;
+  }
+  .footer-title h5 {
+    font-size: 12px;
+  }
+  .footer-title span{
+    margin-left: 16px;
+  }
+  .footer-content{
+    display: none;
+  }
+}
+
+/* 大きいスマホ */
+@media (max-width: 605px) {
+  .swiper img {
+    height: 250px;
+    width: 500px;
+  }
+    /* 新着情報 */
+  .info {
+    margin-top: 4px;
+  }
+  .info-wrapper {
+    max-width: 450px;
+  }
+  .info-content {
+    margin-bottom: 4px;
+  }
+  .info-content p {
+    margin-right: 56px;
+  }
+  .color {
+    display: none;
+  }
+}

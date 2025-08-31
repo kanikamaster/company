@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>新着情報</title>
+  <link rel="stylesheet" href="info.css">
+  <link rel="icon" href="img/company-logo02.png" type="image/png">
+</head>
+
+<body>
+  <!-- ヘッダー -->
+  <header>
+    <a href="index.html">
+    <img src="img/company-logo02.png" alt="企業のロゴマーク" width="70px" height="60px" class="logo">
+    </a>
+    <a href="index.html">
+    <h1>Fiction<span>a</span>l Comp<span>a</span>ny</h1>
+    </a>
+    <ul class="list-1">
+      <li><a href="overview.html">会社概要</a></li>
+      <li><a href="service.html">事業内容</a></li>
+      <li><a href="info.html">新着情報</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+    <ul class="list-2">
+      <li><a href="recruit.html#new-grad"><button class="recruit-btn">新卒採用</button></a></li>
+      <li><a href="recruit.html#career"><button class="recruit-btn">キャリア採用</button></a></li>
+    </ul>
+  </header>
+
+  <!-- メイン -->
+  <main>
+    <div class="back-img">
+      <h1>新着情報</h1>
+    </div>
+    <div class="flex">
+      <div class="news">
+        <p>
+          <a href="">ホーム</a>
+          >
+          <a href="">新着情報</a>
+        </p>
+        <div class="blue"></div>
+        <!-- 12月 -->
+        <div class="contens" id="archive-2025-12">
+          <div class="contents-title">
+            <h2>年末年始休業のお知らせ</h2>
+            <small>2025年12月1日</small>
+          </div>
+          <p>平素よりご愛顧いただきありがとうございます。弊社は12月28日（土）〜1月5日（日）まで年末年始休業とさせていただきます。1月6日（月）より通常営業いたします。</p>
+        </div>
+        <!-- 9月 -->
+        <div class="contens" id="archive-2025-09" style="display: none;">
+          <div class="contents-title">
+            <h2>雑誌「IT革命」10月号に掲載されました</h2>
+            <small>2025年9月25日</small>
+          </div>
+          <p>弊社のプロジェクト事例が「IT革命」2025年10月号に掲載されました。最新のプロジェクト事例について紹介されています。ぜひご覧ください。
+          </p>
+        </div>
+        <!-- 8月 -->
+        <div class="contens" id="archive-2025-08" style="display: none;">
+          <div class="contents-title">
+            <h2>サービスサイト リニューアルのお知らせ</h2>
+            <small>2025年8月20日</small>
+          </div>
+          <p>お客様の利便性向上のため、サービス紹介ページを全面リニューアルいたしました。より見やすく情報を探しやすくなっております。ぜひご覧ください。</p>
+          <div class="contents-title">
+            <h2>夏季休業のお知らせ</h2>
+            <small>2025年8月1日</small>
+          </div>
+          <p>誠に勝手ながら、弊社は以下の期間を夏季休業とさせていただきます。<br>  
+              【休業期間】2025年8月10日（日）〜 2025年8月15日（金）<br>
+              休業期間中にいただいたお問い合わせにつきましては、8月16日以降順次対応いたします。ご不便をおかけいたしますが、何卒ご理解賜りますようお願い申し上げます。</p>
+        </div>
+        <!-- 6月 -->
+        <div class="contens" id="archive-2025-06" style="display: none;">
+          <div class="contents-title">
+            <h2>「PROGRAMING CONFERENCE 2025」に登壇しました</h2>
+            <small>2025年6月17日</small>
+          </div>
+          <p>弊社の社員が「PROGRAMING CONFERENCE 2025」に登壇いたしました。「ユーザー体験を高めるビジュアル設計」をテーマに講演しました。ご清聴ありがとうございました。今後ともよろしくお願いいたします。
+          </p>
+        </div>
+        <!-- 3月 -->
+        <div class="contens" id="archive-2025-03" style="display: none;">
+          <div class="contents-title">
+            <h2>新サービス「Brand Story Lab」提供開始</h2>
+            <small>2025年3月28日</small>
+          </div>
+          <p>ブランド構築支援に特化した新サービス「Brand Story Lab」の提供を開始しました。企業の価値を引き出す戦略設計をお手伝いします。
+          </p>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3>アーカイブ</h3>
+        <p><a href="" data-target="archive-2025-12">2025年12月 (1)</a></p>
+        <p><a href="" data-target="archive-2025-09">2025年09月 (1)</a></p>
+        <p><a href="" data-target="archive-2025-08">2025年08月 (2)</a></p>
+        <p><a href="" data-target="archive-2025-06">2025年06月 (1)</a></p>
+        <p><a href="" data-target="archive-2025-03">2025年03月 (1)</a></p>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const archiveLinks = document.querySelectorAll(".sub a");
+      const contents = document.querySelectorAll(".contens");
+
+      archiveLinks.forEach(link => {
+        link.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetId = this.dataset.target;
+
+          // すべて非表示
+          contents.forEach(c => c.style.display = "none");
+
+          // 対象だけ表示
+          const targetContent = document.getElementById(targetId);
+          if (targetContent) {
+            targetContent.style.display = "block";
+          }
+        });
+      });
+    });
+  </script>
+
+  <!-- フッター -->
+  <footer>
+    <div class="footer-wrapper">
+      <div class="footer-title">
+        <h1>Fictional Company</h1>
+        <h5>住所<span>〒000-0000 京都府京都市○○区○○ ○○ビル12F</span></h5>
+        <h5>電話<span>090-000-0000</span></h5>
+      </div>
+      <div class="footer-content">
+        <h6>会社概要</h6>
+        <p><a href="overview.html#company-info">会社情報</a></p>
+        <p><a href="overview.html#company-idea">企業理念</a></p>
+        <p><a href="overview.html#company-access">アクセス・営業拠点</a></p>
+      </div>
+      <div class="footer-content">
+        <h6>事業内容</h6>
+        <p><a href="service.html#service01">技術者派遣</a></p>
+        <p><a href="service.html#service02">請負</a></p>
+        <p><a href="service.html#service03">グローバルソリューション</a></p>
+      </div>
+      <div class="footer-content">
+        <h6>採用情報</h6>
+        <p><a href="recruit.html#new-grad">新卒採用</a></p>
+        <p><a href="recruit.html#career">キャリア採用</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

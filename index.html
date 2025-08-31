@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fictional Company</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="icon" href="img/company-logo02.png" type="image/png">
+</head>
+
+<body>
+  <!-- ヘッダー -->
+  <header>
+    <a href="index.html">
+    <img src="img/company-logo02.png" alt="企業のロゴマーク" class="logo">
+    </a>
+    <a href="index.html">
+    <h1>Fiction<span>a</span>l Comp<span>a</span>ny</h1>
+    </a>
+    <ul class="list-1">
+      <li><a href="overview.html">会社概要</a></li>
+      <li><a href="service.html">事業内容</a></li>
+      <li><a href="info.html">新着情報</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+    <ul class="list-2">
+      <li><a href="recruit.html#new-grad"><button class="recruit-btn">新卒採用</button></a></li>
+      <li><a href="recruit.html#career"><button class="recruit-btn">キャリア採用</button></a></li>
+    </ul>
+  </header>
+
+  <!-- メイン -->
+  <main>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="img/program.png" alt="トップ画像1" width="800px" height="500px"/>
+        </div>
+        <div class="swiper-slide">
+          <img src="img/city.png" alt="トップ画像2" width="800px" height="500px"/>
+        </div>
+        <div class="swiper-slide">
+          <img src="img/number.png" alt="トップ画像3" width="800px" height="500px"/>
+        </div>
+      </div>
+    </div>
+    <!-- ページネーション -->
+    <div class="swiper-pagination"></div>
+    <!-- SwiperのJS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      new Swiper(".swiper", {
+        loop: true,
+        autoplay: {
+          delay: 3000,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+    </script>
+
+    <!-- 新着情報 -->
+    <div class="info">
+      <h2>新着情報</h2>
+      <small>New Release</small>
+      <div class="info-wrapper">
+        <div class="info-content">
+          <p>2025年12月1日</p>
+          <p class="color">お知らせ</p>
+          <p>年末年始休業のお知らせ</p>
+        </div>
+        <div class="info-content">
+          <p>2025年9月25日</p>
+          <p class="color">お知らせ</p>
+          <p>雑誌「IT革命」10月号に掲載されました</p>
+        </div>
+        <div class="info-content">
+          <p>2025年8月20日</p>
+          <p class="color">お知らせ</p>
+          <p>サービスサイト リニューアルのお知らせ</p>
+        </div>
+      </div>
+      <div class="info-btn">
+        <a href="info.html"><button>一覧</button></a>
+      </div>
+    </div>
+
+    <!-- 会社概要＋提携サービス -->
+    <div class="company-wrapper">
+      <div class="caption">
+        <h2>株式会社架空</h2>
+        <small>Company</small>
+      </div>
+      <div class="square-wrapper">
+        <a href="overview.html">
+        <div class="square">
+          <h3>会社概要</h3>
+          <div class="square-img01"></div>
+          <p>企業情報と理念をご紹介します</p>
+          <div class="arrow"></div>
+        </div>
+        </a>
+        <a href="service.html">
+        <div class="square">
+          <h3>ご提供サービス</h3>
+          <div class="square-img02"></div>
+          <p>高品質な技術をご提供します</p>
+          <div class="arrow"></div>
+        </div>
+        </a>
+      </div>
+
+      <!-- 採用情報 -->
+      <h2>採用情報</h2>
+      <small>Recruit</small>
+      <div class="square-wrapper">
+        <a href="recruit.html#new-grad">
+        <div class="square">
+          <h3>新卒採用</h3>
+          <div class="square-img03"></div>
+          <p>次世代エンジニアを育成します</p>
+          <div class="arrow"></div>
+        </div>
+        <div>
+        </a>
+        <a href="recruit.html#career">
+          <div class="square">
+            <h3>キャリア採用</h3>
+            <div class="square-img04"></div>
+            <p>多様な経験が活きる職場です</p>
+            <div class="arrow"></div>
+          </div>
+        </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- お問い合わせ -->
+    <div class="contact-wrapper">
+      <div class="contact-left">
+        <h4>お問い合わせ</h4>
+      </div>
+      <div class="contact-right">
+        <a href="contact.html"><button>contact us</button></a>
+      </div>
+    </div>
+  </main>
+
+  <!-- フッター -->
+  <footer>
+    <div class="footer-wrapper">
+      <div class="footer-title">
+        <h1>Fictional Company</h1>
+        <h5>住所<span>〒000-0000 京都府京都市○○区○○ ○○ビル12F</span></h5>
+        <h5>電話<span>090-000-0000</span></h5>
+      </div>
+      <div class="footer-content">
+        <h6>会社概要</h6>
+        <a href="overview.html#company-info"><p>会社情報</p></a>
+        <a href="overview.html#company-idea"><p>企業理念</p></a>
+        <a href="overview.html#company-access"><p>アクセス・営業拠点</p></a>
+      </div>
+      <div class="footer-content">
+        <h6>事業内容</h6>
+        <a href="service.html#service01"><p>技術者派遣</p></a>
+        <a href="service.html#service02"><p>請負</p></a>
+        <a href="service.html#service03"><p>グローバルソリューション</p></a>
+      </div>
+      <div class="footer-content">
+        <h6>採用情報</h6>
+        <a href="recruit.html#new-grad"><p>新卒採用</p></a>
+        <a href="recruit.html#career"><p>キャリア採用</p></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

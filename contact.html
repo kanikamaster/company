@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ</title>
+  <link rel="stylesheet" href="contact.css">
+  <link rel="icon" href="img/company-logo02.png" type="image/png">
+</head>
+
+<body>
+  <!-- ヘッダー -->
+  <header>
+    <a href="index.html">
+      <img src="img/company-logo02.png" alt="企業のロゴマーク" width="70px" height="60px" class="logo">
+    </a>
+    <a href="index.html">
+      <h1>Fiction<span>a</span>l Comp<span>a</span>ny</h1>
+    </a>
+    <ul class="list-1">
+      <li><a href="overview.html">会社概要</a></li>
+      <li><a href="service.html">事業内容</a></li>
+      <li><a href="info.html">新着情報</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+    <ul class="list-2">
+      <li><a href="recruit.html#new-grad"><button class="recruit-btn">新卒採用</button></a></li>
+      <li><a href="recruit.html#career"><button class="recruit-btn">キャリア採用</button></a></li>
+    </ul>
+  </header>
+
+  <!-- メイン -->
+  <main>
+    <div class="back-img">
+      <h1>お問い合わせ</h1>
+    </div>
+    <div class="news">
+      <p>
+        <a href="index.html">ホーム</a>
+        >
+        お問い合わせ
+      </p>
+      <div id="contact">
+        <div class="flex">
+          <label for="name">氏名 <span style="color: red;">※必須</span></label><br>
+          <input type="text" id="name" name="name" placeholder="例：山田 太郎" required>
+        </div>
+        <div class="flex">
+          <label for="mail">メールアドレス <span style="color: red;">※必須</span></label><br>
+          <input type="text" id="mail" name="mail" placeholder="例：example@gmail.com" required>
+        </div>
+        <div class="flex">
+          <label for="message">お問い合わせ内容 <span style="color: red;">※必須</span></label><br>
+          <textarea id="message" name="message" rows="5" cols="40" placeholder="ご質問やご相談内容をご記入ください" required></textarea>
+        </div>
+        <button class="send">送信</button>
+      </div>
+  </main>
+
+  <!-- フッター -->
+  <footer>
+    <div class="footer-wrapper">
+      <div class="footer-title">
+        <h1>Fictional Company</h1>
+        <h5>住所<span>〒000-0000 京都府京都市○○区○○ ○○ビル12F</span></h5>
+        <h5>電話<span>090-000-0000</span></h5>
+      </div>
+      <div class="footer-content">
+        <h6>会社概要</h6>
+        <p><a href="overview.html#company-info">会社情報</a></p>
+        <p><a href="overview.html#company-idea">企業理念</a></p>
+        <p><a href="overview.html#company-access">アクセス・営業拠点</a></p>
+      </div>
+      <div class="footer-content">
+        <h6>事業内容</h6>
+        <p><a href="service.html#service01">技術者派遣</a></p>
+        <p><a href="service.html#service02">請負</a></p>
+        <p><a href="service.html#service03">グローバルソリューション</a></p>
+      </div>
+      <div class="footer-content">
+        <h6>採用情報</h6>
+        <p><a href="recruit.html#new-grad">新卒採用</a></p>
+        <p><a href="recruit.html#career">キャリア採用</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
